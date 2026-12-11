@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aryan Singh | F&amp;B Growth Consultant, Mumbai</title>
+<meta name="description" content="Aryan Singh helps F&B brands grow on Swiggy and Zomato, launch products that sell, and run cleaner operations. Based in Mumbai.">
+<meta property="og:title" content="Aryan Singh | F&amp;B Growth Consultant">
+<meta property="og:description" content="Aggregator growth, launches and operations for food brands. 25+ F&B brands worked on.">
+<meta property="og:url" content="https://aryansingh.in">
+<meta property="og:type" content="website">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  /* ===== EASY EDIT: colours ===== */
+  :root{
+    --bg:#F6F2EA; --ink:#16130F; --muted:#6B645A; --line:#DDD5C8;
+    --accent:#E4572E; --card:#FFFDF8;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{background:var(--bg);color:var(--ink);font:400 17px/1.6 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+  a{color:inherit}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+  h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:700;line-height:1.08;letter-spacing:-.01em}
+  .eyebrow{font-size:13px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
+
+  /* nav */
+  nav{position:sticky;top:0;background:rgba(246,242,234,.9);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);z-index:10}
+  nav .wrap{display:flex;justify-content:space-between;align-items:center;height:64px}
+  .logo{font-family:Fraunces,serif;font-weight:700;font-size:20px;text-decoration:none}
+  .logo span{color:var(--accent)}
+  nav ul{display:flex;gap:28px;list-style:none;font-size:15px}
+  nav ul a{text-decoration:none;color:var(--muted)}
+  nav ul a:hover{color:var(--ink)}
+  .btn{display:inline-block;background:var(--ink);color:var(--bg);padding:14px 24px;border-radius:999px;text-decoration:none;font-weight:600;font-size:15px;transition:transform .15s}
+  .btn:hover{transform:translateY(-2px)}
+  .btn.ghost{background:none;color:var(--ink);border:1.5px solid var(--ink)}
+
+  /* hero */
+  .hero{padding:96px 0 72px}
+  .hero h1{font-size:clamp(44px,7vw,84px);margin:18px 0 24px;max-width:17ch}
+  .hero h1 em{font-style:italic;color:var(--accent)}
+  .hero p{font-size:20px;color:var(--muted);max-width:56ch;margin-bottom:36px}
+  .cta{display:flex;gap:12px;flex-wrap:wrap}
+
+  /* numbers */
+  .stats{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .stat{padding:36px 24px}
+  .stat+.stat{border-left:1px solid var(--line)}
+  .stat b{display:block;font-family:Fraunces,serif;font-size:56px;line-height:1;color:var(--accent)}
+  .stat span{display:block;margin-top:10px;color:var(--muted);font-size:15px}
+
+  section{padding:96px 0}
+  section h2{font-size:clamp(34px,4.5vw,52px);margin:14px 0 48px;max-width:20ch}
+
+  /* services */
+  .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:32px}
+  .card .n{font-family:Fraunces,serif;color:var(--accent);font-size:15px;font-weight:700}
+  .card h3{font-size:24px;margin:14px 0 12px}
+  .card p{color:var(--muted);font-size:16px}
+  .card ul{margin-top:16px;padding-left:18px;color:var(--muted);font-size:15px}
+
+  /* work */
+  .work{background:var(--ink);color:var(--bg)}
+  .work .eyebrow{color:var(--accent)}
+  .cases{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+  .case{border:1px solid #3a342c;border-radius:16px;padding:32px}
+  .case b{font-family:Fraunces,serif;font-size:44px;color:var(--accent);line-height:1}
+  .case h3{font-size:22px;margin:16px 0 8px}
+  .case p{color:#B9B0A2;font-size:16px}
+  .brands{margin-top:56px;padding-top:32px;border-top:1px solid #3a342c}
+  .brands p{color:#B9B0A2;font-size:14px;letter-spacing:.08em;text-transform:uppercase;margin-bottom:16px}
+  .brands div{display:flex;flex-wrap:wrap;gap:10px}
+  .brands span{border:1px solid #3a342c;border-radius:999px;padding:8px 16px;font-size:15px}
+
+  /* about */
+  .about{display:grid;grid-template-columns:1fr 1.4fr;gap:56px;align-items:start}
+  .about p{color:var(--muted);margin-bottom:16px;font-size:18px}
+  .about p strong{color:var(--ink);font-weight:600}
+
+  /* contact */
+  .contact{text-align:center;border-top:1px solid var(--line)}
+  .contact h2{margin:14px auto 20px}
+  .contact p{color:var(--muted);font-size:19px;margin-bottom:36px}
+  .contact .cta{justify-content:center}
+
+  footer{padding:32px 0;border-top:1px solid var(--line);font-size:14px;color:var(--muted)}
+  footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+
+  @media(max-width:820px){
+    nav ul{display:none}
+    .stats,.grid,.cases,.about{grid-template-columns:1fr}
+    .stat+.stat{border-left:none;border-top:1px solid var(--line)}
+    .hero{padding:64px 0 48px}
+    section{padding:72px 0}
+  }
+</style>
+</head>
+<body>
+
+<!-- ======================================================
+     EASY EDIT GUIDE
+     - Headline & intro ........ search "HERO"
+     - Numbers ................. search "NUMBERS"
+     - Services ................ search "SERVICES"
+     - Results & brands ........ search "WORK"
+     - About ................... search "ABOUT"
+     - Email / LinkedIn ........ search "CONTACT"
+     ====================================================== -->
+
+<nav>
+  <div class="wrap">
+    <a href="#" class="logo">Aryan Singh<span>.</span></a>
+    <ul>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#work">Work</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <a href="#contact" class="btn">Let's talk</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<header class="hero">
+  <div class="wrap">
+    <div class="eyebrow">F&amp;B Growth Consultant · Mumbai</div>
+    <h1>I help food brands <em>sell more</em> and run smarter.</h1>
+    <p>Aggregator growth, product launches and operations for restaurants, cloud kitchens and cafés. Hands-on work from someone who runs brands day to day.</p>
+    <div class="cta">
+      <a href="#contact" class="btn">Book a free call</a>
+      <a href="#work" class="btn ghost">See results</a>
+    </div>
+  </div>
+</header>
+
+<!-- NUMBERS -->
+<div class="wrap">
+  <div class="stats">
+    <div class="stat"><b>25+</b><span>F&amp;B brands worked on</span></div>
+    <div class="stat"><b>8.5%+</b><span>Month-on-month aggregator sales growth</span></div>
+    <div class="stat"><b>12x</b><span>Sales after a product launch I strategised</span></div>
+  </div>
+</div>
+
+<!-- SERVICES -->
+<section id="services">
+  <div class="wrap">
+    <div class="eyebrow">Services</div>
+    <h2>Three things I do well.</h2>
+    <div class="grid">
+      <div class="card">
+        <div class="n">01</div>
+        <h3>Aggregator growth</h3>
+        <p>Grow orders on Swiggy, Zomato, District and EazyDiner.</p>
+        <ul><li>Menu and listing optimisation</li><li>Offers and ad spend</li><li>Ratings and cancellation control</li></ul>
+      </div>
+      <div class="card">
+        <div class="n">02</div>
+        <h3>Launches that sell</h3>
+        <p>Plan and launch new products, outlets and campaigns.</p>
+        <ul><li>Launch plan and timeline</li><li>Influencer and review strategy</li><li>Print and in-store creatives</li></ul>
+      </div>
+      <div class="card">
+        <div class="n">03</div>
+        <h3>Ops &amp; systems</h3>
+        <p>Set up the tools and reporting a growing brand needs.</p>
+        <ul><li>POS setup and staff training (Petpooja)</li><li>Loyalty programmes</li><li>Sales and outlet dashboards</li></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WORK -->
+<section id="work" class="work">
+  <div class="wrap">
+    <div class="eyebrow">Selected results</div>
+    <h2>Numbers, not promises.</h2>
+    <div class="cases">
+      <div class="case">
+        <b>12x</b>
+        <h3>Molten cookie launch, NotFar café</h3>
+        <p>Proposed an influencer-review strategy for the launch. Sales of the product rose 12x after it went live.</p>
+      </div>
+      <div class="case">
+        <b>8.5%+</b>
+        <h3>Aggregator growth, Bad Boy Pizza &amp; Tiger Yaki</h3>
+        <p>Sole point of contact for Swiggy, Zomato, District and EazyDiner. At least 8.5% month-on-month sales growth since taking over.</p>
+      </div>
+      <div class="case">
+        <b>3</b>
+        <h3>New outlet investors onboarded</h3>
+        <p>Helped onboard franchise investors for Bad Boy Pizza's Surat, Ahmedabad and Mahavir Nagar outlets.</p>
+      </div>
+      <div class="case">
+        <b>1</b>
+        <h3>POS owner from day one</h3>
+        <p>Ran Petpooja at NotFar since launch and trained the team on POS and software.</p>
+      </div>
+    </div>
+    <div class="brands">
+      <p>Brands I've worked on include</p>
+      <div>
+        <span>Bad Boy Pizza</span><span>Tiger Yaki</span><span>NotFar</span><span>Hot Heads</span>
+        <span>Badmash Biryani</span><span>Bhayankar Burger</span><span>Big Fat Monk</span><span>Koolfi</span>
+        <span>Panda Momos</span><span>Starboy Pizza</span><span>Miami Waffles</span><span>+ 15 more</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="wrap about">
+    <div>
+      <div class="eyebrow">About</div>
+      <h2>Operator first, consultant second.</h2>
+    </div>
+    <div>
+      <p>I'm <strong>Aryan Singh</strong>, based in Mumbai. I work in the Founder's Office at Ghost Kitchens India, managing aggregator platforms, software and launches across celebrity-backed food brands.</p>
+      <p>Before that, I ran sales and operations at Rathi Silver, including exhibitions in Delhi and Mumbai. I'm also studying management (BMS, Finance).</p>
+      <p>I take on a few brands at a time on the side, so each one gets real attention.</p>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="contact">
+  <div class="wrap">
+    <div class="eyebrow">Contact</div>
+    <h2>Let's grow your brand.</h2>
+    <p>Tell me about your brand and where you're stuck. I reply within 24 hours.</p>
+    <div class="cta">
+      <a href="mailto:aryansingh7092@gmail.com" class="btn">Email me</a>
+      <a href="https://www.linkedin.com/in/aryansingh1508/" class="btn ghost" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Aryan Singh</span>
+    <span>aryansingh.in</span>
+  </div>
+</footer>
+
+</body>
+</html>
