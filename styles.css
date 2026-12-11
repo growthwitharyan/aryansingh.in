@@ -1525,3 +1525,12 @@ body, button, input, .btn, .pill, .tool-card__txt, .tk-card__txt, .service__txt,
   .svc-panel__list .service__logos { grid-column: auto; justify-content: flex-end; flex-wrap: nowrap; }
   .svc-panel__txt h4 { font-size: 15px; }
 }
+.btn--lt svg { fill: #43E55E; }
+.btn--lt:hover svg { fill: #fff; }
+.footer .btn--lt svg { fill: currentColor; }
+.cover__btns .btn--solid { white-space: nowrap; }
+@media (max-width: 420px) {
+  .cover__btns { gap: 8px; }
+  .cover__btns .btn--solid { padding: 15px 18px; letter-spacing: 0.1em; }
+  .cover__btns .btn--icon { width: 48px; min-width: 48px; height: 48px; }
+}
